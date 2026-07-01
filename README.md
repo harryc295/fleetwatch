@@ -1,5 +1,7 @@
 # FleetWatch
 
+[![CI](https://github.com/harryc295/fleetwatch/actions/workflows/ci.yml/badge.svg)](https://github.com/harryc295/fleetwatch/actions/workflows/ci.yml)
+
 Security posture management for a fleet of AI agents and MCP servers: a registry of what exists, continuous checks that approved tool schemas haven't changed since approval, org-wide policy enforcement, and an audit trail you can hand to an auditor.
 
 Point tools for MCP security already exist. [mcp-security-scanner](https://github.com/harryc295/mcp-security-scanner) audits a config once. [mcp-sentinel](https://github.com/harryc295/mcp-sentinel) scores tool calls inside one session. [tool-poisoning-bench](https://github.com/harryc295/tool-poisoning-bench) measured how often a server can swap its tool schemas after a user approves them (the rug-pull). [agent-privilege-mapper](https://github.com/harryc295/agent-privilege-mapper) finds the lethal trifecta in a single config. None of them answer the question a security team asks first: what agents and MCP servers does this org run, and are they still what we approved? FleetWatch is that layer.
