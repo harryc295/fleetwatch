@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "comment": "FleetWatch org policy. Version-control this file; changes to it ARE your governance changes.",
+  "allowed_servers": ["*"],
+  "denied_servers": ["*-unvetted", "shadow-*"],
+  "denied_tools": ["shell_exec", "eval_*"],
+  "forbidden_capability_combos": [
+    {
+      "name": "lethal-trifecta",
+      "all_of": ["private_data", "untrusted_content", "exfiltration"]
+    }
+  ],
+  "event_score_alert_threshold": 0.8
+}
